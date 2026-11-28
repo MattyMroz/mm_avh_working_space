@@ -1,6 +1,6 @@
 # MM_AVH Working Space
 
-Konsolowy program na Windows (Python 3.14, `uv`): wyciąga ścieżki i napisy z MKV, tłumaczy napisy, lektoruje je przez TTS i scala wynik z wideo.
+Konsolowy program na Windows (Python 3.15, `uv`): wyciąga ścieżki i napisy z MKV, tłumaczy napisy, lektoruje je przez TTS i scala wynik z wideo.
 
 ## Uruchomienie i kontrole
 
