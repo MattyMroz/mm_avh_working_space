@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.14+-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Python-3.15+-blue?logo=python" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows" alt="Windows">
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>

@@ -3,7 +3,7 @@ name = "mm-avh-working-space"
 version = "2.0.0"
 description = "Multimedia Magic – Audio Visual Heaven - Zestaw narzędzi do przetwarzania multimediów, lektorowania i tworzenia audiobooków"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "accelerate>=1.13.0",
     "async-timeout>=5.0.1",
